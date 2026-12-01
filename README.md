@@ -1,5 +1,5 @@
 Copyright (C) 2024 - The LineageOS Project
-Copyright (C) 2026 - Paranoid Android
+Copyright (C) 2026 - Neoteric OS
 
 Device configuration for Xiaomi 11T Pro
 =======================================

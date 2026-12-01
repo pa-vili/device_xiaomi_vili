@@ -6,8 +6,8 @@
 # Inherit from vili device
 $(call inherit-product, device/xiaomi/vili/device.mk)
 
-# Inherit from AOSPA common product configuration
-$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
+# Inherit from the Neoteric configuration.
+$(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
 # Boot animation
 TARGET_BOOT_ANIMATION_RES := 1080
@@ -17,12 +17,14 @@ PRODUCT_BRAND := Xiaomi
 PRODUCT_DEVICE := vili
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_MODEL := 2107113SG
-PRODUCT_NAME := aospa_vili
+PRODUCT_NAME := vili
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="vili_global-user 14 UKQ1.231207.002 V816.0.22.0.UKDMIXM release-keys" \
     BuildFingerprint=Xiaomi/vili_global/vili:14/UKQ1.231207.002/V816.0.22.0.UKDMIXM:user/release-keys \
+    DeviceName=vili \
     DeviceProduct=vili \
+    SystemDevice=vili \
     SystemName=vili_global
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi

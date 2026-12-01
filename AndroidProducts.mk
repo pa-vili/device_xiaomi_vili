@@ -4,9 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aospa_vili.mk
-
-COMMON_LUNCH_CHOICES := \
-    aospa_vili-user \
-    aospa_vili-userdebug \
-    aospa_vili-eng
+    $(LOCAL_DIR)/vili.mk
