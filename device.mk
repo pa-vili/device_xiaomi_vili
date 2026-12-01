@@ -26,6 +26,7 @@ PRODUCT_PACKAGES += \
     NfcOverlayVili
 
 PRODUCT_COPY_FILES += \
+    device/xiaomi/vili-kernel/Image:kernel \
     $(LOCAL_PATH)/rro_overlays/config-odm.xml:$(TARGET_COPY_OUT_ODM)/overlay/config/config.xml
 
 # Soong namespaces
